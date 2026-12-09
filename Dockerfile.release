@@ -4,7 +4,7 @@
 # GoReleaser already built for each platform instead of compiling again. The
 # Dockerfile next to this one builds from source (make docker-build). Keep the
 # runtime stage of both in sync.
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG TARGETPLATFORM
 
